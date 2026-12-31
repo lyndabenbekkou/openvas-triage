@@ -1,5 +1,7 @@
 # openvas-triage
 
+[![tests](https://github.com/lyndabenbekkou/openvas-triage/actions/workflows/tests.yml/badge.svg)](https://github.com/lyndabenbekkou/openvas-triage/actions/workflows/tests.yml)
+
 Outil en ligne de commande qui transforme un rapport de scan OpenVAS (Greenbone) en plan de remédiation priorisé. Chaque vulnérabilité est croisée avec le catalogue KEV de la CISA, le score EPSS de FIRST, son score CVSS et le contexte de l'hôte touché, puis les corrections sont regroupées en actions avec une échéance.
 
 ![Extrait du plan de remédiation généré sur le lab](docs/img/plan-remediation.png)
