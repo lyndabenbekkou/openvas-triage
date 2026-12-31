@@ -1,0 +1,4 @@
+IP,Hostname,Port,Port Protocol,CVSS,Severity,QoD,Solution Type,NVT Name,Summary,Specific Result,NVT OID,CVEs,Task ID,Task Name,Timestamp,Result ID,Impact,Solution,Affected Software/OS,Vulnerability Insight,Vulnerability Detection Method,Product Detection Result,BIDs,CERTs,Other References
+10.0.0.5,srv-test,443,tcp,9.8,High,95%,VendorFix,Vulnérabilité CSV,"Résumé, avec une virgule",,1.2.3.1,"CVE-2021-44228,CVE-2021-45046",t1,Test CSV,2026-03-02T09:15:00Z,res-1,,"Update to version 2.0 or later.",,,,,,,
+10.0.0.6,,,tcp,0.0,Log,80%,,Détection OS,,,1.2.3.9,,t1,Test CSV,2026-03-02T09:20:00Z,res-2,,,,,,,,,
+10.0.0.6,,22,tcp,5.3,Medium,80%,VendorFix,OpenSSH,,,1.2.3.2,CVE-2018-15473,t1,Test CSV,2026-03-02T10:45:00Z,res-3,,Update to version 7.8 or later.,,,,,,,

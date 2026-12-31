@@ -1,0 +1,32 @@
+# Politique de priorisation par défaut.
+# Copiez ce fichier, adaptez les valeurs à votre organisation et passez-le avec --politique.
+
+[seuils]
+# Probabilité d'exploitation EPSS (entre 0 et 1) au-dessus de laquelle une vulnérabilité
+# est considérée comme très susceptible d'être exploitée dans les 30 jours.
+epss_eleve = 0.5
+# En dessous de ce seuil, EPSS n'influence plus la priorité.
+epss_moyen = 0.1
+
+# Seuils CVSS utilisés quand ni le catalogue KEV ni EPSS ne donnent de signal.
+cvss_critique = 9.0
+cvss_haut = 7.0
+cvss_moyen = 4.0
+
+# Qualité de détection (QoD) de Greenbone en dessous de laquelle un résultat est
+# signalé comme à vérifier. 70 % est la valeur par défaut des filtres de Greenbone.
+qod_minimum = 70
+
+[delais]
+# Délai de correction en jours, compté à partir de la fin du scan.
+P1 = 7
+P2 = 30
+P3 = 90
+P4 = 180
+
+[options]
+# Si vrai, une vulnérabilité du catalogue KEV prend l'échéance de la CISA quand elle
+# est plus proche que celle de la politique. Ces échéances s'imposent aux agences
+# fédérales américaines et sont souvent déjà passées pour les entrées anciennes,
+# c'est pourquoi l'option est désactivée par défaut.
+echeance_kev = false

@@ -1,0 +1,7 @@
+ip,nom,role,exposition,criticite,proprietaire
+192.168.56.10,web-vitrine,Site vitrine et formulaire de contact,internet,haute,Équipe web
+192.168.56.11,app-recherche,Moteur de recherche du catalogue produits,interne,critique,Équipe applications
+192.168.56.12,srv-cgi,Scripts d'intégration historiques,interne,moyenne,Équipe infrastructure
+192.168.56.13,srv-php-ancien,Ancienne application en cours de décommissionnement,isolé,basse,Équipe applications
+192.168.56.20,poste-admin,Poste d'administration des serveurs,interne,haute,Équipe infrastructure
+192.168.56.21,srv-tomcat,Applications métier Java,interne,haute,Équipe applications

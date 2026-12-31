@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<get_reports_response status="200" status_text="OK">
+  <report id="r1">
+    <report id="r1">
+      <task id="t1"><name>Test unitaire</name></task>
+      <scan_start>2026-03-02T09:00:00Z</scan_start>
+      <results start="1" max="5">
+        <result id="res-1">
+          <name>Vulnérabilité avec références modernes</name>
+          <host>10.0.0.5<asset asset_id="a1"/><hostname>srv-test</hostname></host>
+          <port>443/tcp</port>
+          <nvt oid="1.2.3.1">
+            <name>Vulnérabilité avec références modernes</name>
+            <family>Web Servers</family>
+            <cvss_base>9.8</cvss_base>
+            <severities score="9.8"><severity type="cvss_base_v3"><score>9.8</score><value>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</value></severity></severities>
+            <tags>summary=Résumé de test|solution_type=VendorFix</tags>
+            <solution type="VendorFix">Update to version 2.0 or later.</solution>
+            <refs><ref type="cve" id="CVE-2021-44228"/><ref type="url" id="https://example.org"/><ref type="cve" id="cve-2021-45046"/></refs>
+          </nvt>
+          <threat>High</threat>
+          <severity>9.8</severity>
+          <qod><value>95</value><type>remote_active</type></qod>
+          <notes><note id="n1"><text>Une note</text><result id="res-1"/></note></notes>
+        </result>
+        <result id="res-2">
+          <name>Ancien format avec élément cve</name>
+          <host>10.0.0.6</host>
+          <port>22/tcp</port>
+          <nvt oid="1.2.3.2">
+            <name>Ancien format avec élément cve</name>
+            <family>General</family>
+            <cvss_base>5.0</cvss_base>
+            <cve>CVE-2018-15473, CVE-2016-6210</cve>
+            <tags>cvss_base_vector=AV:N/AC:L/Au:N/C:P/I:N/A:N|summary=Ancien format</tags>
+          </nvt>
+          <threat>Medium</threat>
+          <severity>5.0</severity>
+          <qod><value>80</value></qod>
+        </result>
+        <result id="res-3">
+          <name>Détection de service</name>
+          <host>10.0.0.6</host>
+          <port>22/tcp</port>
+          <nvt oid="1.2.3.3"><name>Détection de service</name><cvss_base>0.0</cvss_base><cve>NOCVE</cve></nvt>
+          <threat>Log</threat>
+          <severity>0.0</severity>
+          <qod><value>80</value></qod>
+        </result>
+        <result id="res-4">
+          <name>Faux positif déclaré</name>
+          <host>10.0.0.7</host>
+          <port>80/tcp</port>
+          <nvt oid="1.2.3.4"><name>Faux positif déclaré</name><cvss_base>7.5</cvss_base></nvt>
+          <threat>False Positive</threat>
+          <severity>-1.0</severity>
+          <qod><value>70</value></qod>
+        </result>
+        <result id="res-5">
+          <name>Score absent mais vecteur présent</name>
+          <host>10.0.0.7</host>
+          <port>80/tcp</port>
+          <nvt oid="1.2.3.5">
+            <name>Score absent mais vecteur présent</name>
+            <family>Web Servers</family>
+            <tags>cvss_base_vector=CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|summary=Vecteur seul</tags>
+          </nvt>
+          <threat>High</threat>
+          <qod><value>50</value></qod>
+        </result>
+      </results>
+      <scan_end>2026-03-02T11:30:00Z</scan_end>
+    </report>
+  </report>
+</get_reports_response>

@@ -1,0 +1,3 @@
+IP,Nom,Rôle,Exposition,Criticité,Propriétaire
+10.0.0.5,srv-test,Serveur web de test,Internet,Haute,Équipe web
+10.0.0.6,srv-ssh,Bastion,isolé,basse,Équipe infra

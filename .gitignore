@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# plans générés localement et rapports de scan réels, qui contiennent des données sensibles
+/plan/
+/rapports/
+*.local.csv

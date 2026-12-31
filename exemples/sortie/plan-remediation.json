@@ -1,0 +1,683 @@
+{
+  "outil": {
+    "nom": "ovtriage",
+    "version": "0.1.0"
+  },
+  "genere_le": "2026-12-23T11:27:20+01:00",
+  "scan": {
+    "source": "rapport-openvas.xml",
+    "tache": "Lab vulnérabilités, réseau 192.168.56.0/24",
+    "debut": "2026-12-18T20:58:02+00:00",
+    "fin": "2026-12-18T22:41:37+00:00",
+    "resultats_log_ecartes": 3,
+    "faux_positifs_ecartes": 0
+  },
+  "sources": {
+    "kev_version": "2026.12.18",
+    "kev_entrees": 6,
+    "epss_date": "2026-12-18",
+    "politique": "politique par défaut"
+  },
+  "date_reference": "2026-12-18",
+  "synthese": {
+    "actions": {
+      "P1": 4,
+      "P2": 3,
+      "P3": 4,
+      "P4": 1
+    },
+    "vulnerabilites": {
+      "P1": 5,
+      "P2": 3,
+      "P3": 4,
+      "P4": 1
+    }
+  },
+  "actions": [
+    {
+      "id": "A01",
+      "priorite": "P1",
+      "echeance": "2026-12-25",
+      "titre": "Apache Solr Log4j RCE Vulnerability (Log4Shell)",
+      "type_correctif": "VendorFix",
+      "correctif": "Update Apache Solr to version 8.11.1 or later, or upgrade the bundled Apache Log4j library to version 2.17.1 or later.",
+      "hotes": [
+        "192.168.56.11"
+      ],
+      "cve": [
+        "CVE-2021-44228"
+      ],
+      "responsables": [
+        "Équipe applications"
+      ],
+      "resultats": [
+        {
+          "hote": "192.168.56.11",
+          "nom_hote": "app-recherche",
+          "port": "8983/tcp",
+          "oid": "1.3.6.1.4.1.25623.1.0.900105",
+          "vulnerabilite": "Apache Solr Log4j RCE Vulnerability (Log4Shell)",
+          "famille": "Web application abuses",
+          "cve": [
+            "CVE-2021-44228"
+          ],
+          "cvss": 10.0,
+          "vecteur_cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "qod": 95,
+          "kev": [
+            {
+              "cve": "CVE-2021-44228",
+              "ajout": "2021-12-10",
+              "echeance_cisa": "2021-12-24",
+              "rançongiciel": true
+            }
+          ],
+          "epss": {
+            "cve": "CVE-2021-44228",
+            "score": 0.9436,
+            "centile": 0.9997,
+            "date": "2026-12-18"
+          },
+          "exposition": "interne",
+          "criticite": "critique",
+          "hote_inventorie": true,
+          "priorite": "P1",
+          "raisons": [
+            "CVE-2021-44228 figure au catalogue KEV : la faille est exploitée en conditions réelles",
+            "utilisée dans des campagnes de rançongiciel selon la CISA",
+            "hôte réseau interne, criticité critique"
+          ],
+          "a_confirmer": false
+        }
+      ]
+    },
+    {
+      "id": "A02",
+      "priorite": "P1",
+      "echeance": "2026-12-25",
+      "titre": "Apache HTTP Server 2.4.49 Path Traversal and Remote Code Execution Vulnerability (et 1 autre vulnérabilité)",
+      "type_correctif": "VendorFix",
+      "correctif": "Update to version 2.4.51 or later.",
+      "hotes": [
+        "192.168.56.10"
+      ],
+      "cve": [
+        "CVE-2021-41773",
+        "CVE-2021-42013"
+      ],
+      "responsables": [
+        "Équipe web"
+      ],
+      "resultats": [
+        {
+          "hote": "192.168.56.10",
+          "nom_hote": "web-vitrine",
+          "port": "80/tcp",
+          "oid": "1.3.6.1.4.1.25623.1.0.900100",
+          "vulnerabilite": "Apache HTTP Server 2.4.49 Path Traversal and Remote Code Execution Vulnerability",
+          "famille": "Web Servers",
+          "cve": [
+            "CVE-2021-41773"
+          ],
+          "cvss": 7.5,
+          "vecteur_cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "qod": 99,
+          "kev": [
+            {
+              "cve": "CVE-2021-41773",
+              "ajout": "2021-11-03",
+              "echeance_cisa": "2021-11-17",
+              "rançongiciel": false
+            }
+          ],
+          "epss": {
+            "cve": "CVE-2021-41773",
+            "score": 0.9442,
+            "centile": 0.9998,
+            "date": "2026-12-18"
+          },
+          "exposition": "internet",
+          "criticite": "haute",
+          "hote_inventorie": true,
+          "priorite": "P1",
+          "raisons": [
+            "CVE-2021-41773 figure au catalogue KEV : la faille est exploitée en conditions réelles",
+            "hôte exposé sur internet, criticité haute"
+          ],
+          "a_confirmer": false
+        },
+        {
+          "hote": "192.168.56.10",
+          "nom_hote": "web-vitrine",
+          "port": "80/tcp",
+          "oid": "1.3.6.1.4.1.25623.1.0.900101",
+          "vulnerabilite": "Apache HTTP Server 2.4.49 - 2.4.50 Path Traversal and Remote Code Execution Vulnerability",
+          "famille": "Web Servers",
+          "cve": [
+            "CVE-2021-42013"
+          ],
+          "cvss": 9.8,
+          "vecteur_cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "qod": 99,
+          "kev": [
+            {
+              "cve": "CVE-2021-42013",
+              "ajout": "2021-11-03",
+              "echeance_cisa": "2021-11-17",
+              "rançongiciel": false
+            }
+          ],
+          "epss": {
+            "cve": "CVE-2021-42013",
+            "score": 0.9431,
+            "centile": 0.9996,
+            "date": "2026-12-18"
+          },
+          "exposition": "internet",
+          "criticite": "haute",
+          "hote_inventorie": true,
+          "priorite": "P1",
+          "raisons": [
+            "CVE-2021-42013 figure au catalogue KEV : la faille est exploitée en conditions réelles",
+            "hôte exposé sur internet, criticité haute"
+          ],
+          "a_confirmer": false
+        }
+      ]
+    },
+    {
+      "id": "A03",
+      "priorite": "P1",
+      "echeance": "2026-12-25",
+      "titre": "Apache Tomcat AJP RCE Vulnerability (Ghostcat)",
+      "type_correctif": "VendorFix",
+      "correctif": "Update to version 7.0.100, 8.5.51, 9.0.31 or later, or disable the AJP connector if it is not used.",
+      "hotes": [
+        "192.168.56.21"
+      ],
+      "cve": [
+        "CVE-2020-1938"
+      ],
+      "responsables": [
+        "Équipe applications"
+      ],
+      "resultats": [
+        {
+          "hote": "192.168.56.21",
+          "nom_hote": "srv-tomcat",
+          "port": "8009/tcp",
+          "oid": "1.3.6.1.4.1.25623.1.0.900113",
+          "vulnerabilite": "Apache Tomcat AJP RCE Vulnerability (Ghostcat)",
+          "famille": "Web Servers",
+          "cve": [
+            "CVE-2020-1938"
+          ],
+          "cvss": 9.8,
+          "vecteur_cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "qod": 99,
+          "kev": [
+            {
+              "cve": "CVE-2020-1938",
+              "ajout": "2022-03-03",
+              "echeance_cisa": "2022-03-17",
+              "rançongiciel": false
+            }
+          ],
+          "epss": {
+            "cve": "CVE-2020-1938",
+            "score": 0.944,
+            "centile": 0.9997,
+            "date": "2026-12-18"
+          },
+          "exposition": "interne",
+          "criticite": "haute",
+          "hote_inventorie": true,
+          "priorite": "P1",
+          "raisons": [
+            "CVE-2020-1938 figure au catalogue KEV : la faille est exploitée en conditions réelles",
+            "hôte réseau interne, criticité haute"
+          ],
+          "a_confirmer": false
+        }
+      ]
+    },
+    {
+      "id": "A04",
+      "priorite": "P1",
+      "echeance": "2026-12-25",
+      "titre": "GNU Bash Environment Variable Handling Shell Remote Command Execution Vulnerability (Shellshock)",
+      "type_correctif": "VendorFix",
+      "correctif": "Update GNU Bash to a version that fixes CVE-2014-6271 and CVE-2014-7169.",
+      "hotes": [
+        "192.168.56.12"
+      ],
+      "cve": [
+        "CVE-2014-6271"
+      ],
+      "responsables": [
+        "Équipe infrastructure"
+      ],
+      "resultats": [
+        {
+          "hote": "192.168.56.12",
+          "nom_hote": "srv-cgi",
+          "port": "8080/tcp",
+          "oid": "1.3.6.1.4.1.25623.1.0.900106",
+          "vulnerabilite": "GNU Bash Environment Variable Handling Shell Remote Command Execution Vulnerability (Shellshock)",
+          "famille": "Web application abuses",
+          "cve": [
+            "CVE-2014-6271"
+          ],
+          "cvss": 9.8,
+          "vecteur_cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "qod": 100,
+          "kev": [
+            {
+              "cve": "CVE-2014-6271",
+              "ajout": "2022-01-28",
+              "echeance_cisa": "2022-07-28",
+              "rançongiciel": false
+            }
+          ],
+          "epss": {
+            "cve": "CVE-2014-6271",
+            "score": 0.9425,
+            "centile": 0.9994,
+            "date": "2026-12-18"
+          },
+          "exposition": "interne",
+          "criticite": "moyenne",
+          "hote_inventorie": true,
+          "priorite": "P1",
+          "raisons": [
+            "CVE-2014-6271 figure au catalogue KEV : la faille est exploitée en conditions réelles",
+            "hôte réseau interne, criticité moyenne"
+          ],
+          "a_confirmer": false
+        }
+      ]
+    },
+    {
+      "id": "A05",
+      "priorite": "P2",
+      "echeance": "2027-01-17",
+      "titre": "PHP-CGI Query String Parameter Handling Remote Code Execution Vulnerability",
+      "type_correctif": "VendorFix",
+      "correctif": "Update PHP to version 5.3.13, 5.4.3 or later.",
+      "hotes": [
+        "192.168.56.13"
+      ],
+      "cve": [
+        "CVE-2012-1823"
+      ],
+      "responsables": [
+        "Équipe applications"
+      ],
+      "resultats": [
+        {
+          "hote": "192.168.56.13",
+          "nom_hote": "srv-php-ancien",
+          "port": "80/tcp",
+          "oid": "1.3.6.1.4.1.25623.1.0.900109",
+          "vulnerabilite": "PHP-CGI Query String Parameter Handling Remote Code Execution Vulnerability",
+          "famille": "Web application abuses",
+          "cve": [
+            "CVE-2012-1823"
+          ],
+          "cvss": 7.5,
+          "vecteur_cvss": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "qod": 99,
+          "kev": [
+            {
+              "cve": "CVE-2012-1823",
+              "ajout": "2022-03-25",
+              "echeance_cisa": "2022-04-15",
+              "rançongiciel": false
+            }
+          ],
+          "epss": {
+            "cve": "CVE-2012-1823",
+            "score": 0.9408,
+            "centile": 0.9991,
+            "date": "2026-12-18"
+          },
+          "exposition": "isole",
+          "criticite": "basse",
+          "hote_inventorie": true,
+          "priorite": "P2",
+          "raisons": [
+            "CVE-2012-1823 figure au catalogue KEV : la faille est exploitée en conditions réelles",
+            "ramenée en P2 car hôte isolé, criticité basse"
+          ],
+          "a_confirmer": false
+        }
+      ]
+    },
+    {
+      "id": "A06",
+      "priorite": "P2",
+      "echeance": "2027-01-17",
+      "titre": "SSH Prefix Truncation Vulnerability (Terrapin Attack)",
+      "type_correctif": "VendorFix",
+      "correctif": "Update OpenSSH to version 9.6 or later, or disable the ChaCha20-Poly1305 cipher and the Encrypt-then-MAC modes.",
+      "hotes": [
+        "192.168.56.20"
+      ],
+      "cve": [
+        "CVE-2023-48795"
+      ],
+      "responsables": [
+        "Équipe infrastructure"
+      ],
+      "resultats": [
+        {
+          "hote": "192.168.56.20",
+          "nom_hote": "poste-admin",
+          "port": "22/tcp",
+          "oid": "1.3.6.1.4.1.25623.1.0.900110",
+          "vulnerabilite": "SSH Prefix Truncation Vulnerability (Terrapin Attack)",
+          "famille": "General",
+          "cve": [
+            "CVE-2023-48795"
+          ],
+          "cvss": 5.9,
+          "vecteur_cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N",
+          "qod": 70,
+          "kev": [],
+          "epss": {
+            "cve": "CVE-2023-48795",
+            "score": 0.156,
+            "centile": 0.947,
+            "date": "2026-12-18"
+          },
+          "exposition": "interne",
+          "criticite": "haute",
+          "hote_inventorie": true,
+          "priorite": "P2",
+          "raisons": [
+            "EPSS de 16% pour CVE-2023-48795 : exploitation possible",
+            "hôte réseau interne, criticité haute"
+          ],
+          "a_confirmer": false
+        }
+      ]
+    },
+    {
+      "id": "A07",
+      "priorite": "P2",
+      "echeance": "2027-01-17",
+      "titre": "Apache Tomcat Manager Default Credentials",
+      "type_correctif": "Workaround",
+      "correctif": "Change the password of the manager account or remove the account if it is not needed.",
+      "hotes": [
+        "192.168.56.21"
+      ],
+      "cve": [],
+      "responsables": [
+        "Équipe applications"
+      ],
+      "resultats": [
+        {
+          "hote": "192.168.56.21",
+          "nom_hote": "srv-tomcat",
+          "port": "8080/tcp",
+          "oid": "1.3.6.1.4.1.25623.1.0.900114",
+          "vulnerabilite": "Apache Tomcat Manager Default Credentials",
+          "famille": "Default Accounts",
+          "cve": [],
+          "cvss": 9.8,
+          "vecteur_cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "qod": 95,
+          "kev": [],
+          "epss": null,
+          "exposition": "interne",
+          "criticite": "haute",
+          "hote_inventorie": true,
+          "priorite": "P2",
+          "raisons": [
+            "aucun signal d'exploitation disponible (pas de CVE ou pas de score EPSS)",
+            "CVSS critique (9.8)",
+            "hôte réseau interne, criticité haute"
+          ],
+          "a_confirmer": false
+        }
+      ]
+    },
+    {
+      "id": "A08",
+      "priorite": "P3",
+      "echeance": "2027-03-18",
+      "titre": "OpenSSH Username Enumeration Vulnerability",
+      "type_correctif": "VendorFix",
+      "correctif": "Update to version 7.8 or later.",
+      "hotes": [
+        "192.168.56.12"
+      ],
+      "cve": [
+        "CVE-2018-15473"
+      ],
+      "responsables": [
+        "Équipe infrastructure"
+      ],
+      "resultats": [
+        {
+          "hote": "192.168.56.12",
+          "nom_hote": "srv-cgi",
+          "port": "22/tcp",
+          "oid": "1.3.6.1.4.1.25623.1.0.900107",
+          "vulnerabilite": "OpenSSH Username Enumeration Vulnerability",
+          "famille": "General",
+          "cve": [
+            "CVE-2018-15473"
+          ],
+          "cvss": 5.3,
+          "vecteur_cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+          "qod": 80,
+          "kev": [],
+          "epss": {
+            "cve": "CVE-2018-15473",
+            "score": 0.213,
+            "centile": 0.956,
+            "date": "2026-12-18"
+          },
+          "exposition": "interne",
+          "criticite": "moyenne",
+          "hote_inventorie": true,
+          "priorite": "P3",
+          "raisons": [
+            "EPSS de 21% pour CVE-2018-15473 : exploitation possible",
+            "P3 car hôte réseau interne, criticité moyenne"
+          ],
+          "a_confirmer": false
+        }
+      ]
+    },
+    {
+      "id": "A09",
+      "priorite": "P3",
+      "echeance": "2027-03-18",
+      "titre": "Apache HTTP Server < 2.4.52 mod_proxy SSRF Vulnerability",
+      "type_correctif": "VendorFix",
+      "correctif": "Update to version 2.4.52 or later.",
+      "hotes": [
+        "192.168.56.10"
+      ],
+      "cve": [
+        "CVE-2021-44224"
+      ],
+      "responsables": [
+        "Équipe web"
+      ],
+      "resultats": [
+        {
+          "hote": "192.168.56.10",
+          "nom_hote": "web-vitrine",
+          "port": "80/tcp",
+          "oid": "1.3.6.1.4.1.25623.1.0.900102",
+          "vulnerabilite": "Apache HTTP Server < 2.4.52 mod_proxy SSRF Vulnerability",
+          "famille": "Web Servers",
+          "cve": [
+            "CVE-2021-44224"
+          ],
+          "cvss": 8.2,
+          "vecteur_cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H",
+          "qod": 30,
+          "kev": [],
+          "epss": {
+            "cve": "CVE-2021-44224",
+            "score": 0.081,
+            "centile": 0.918,
+            "date": "2026-12-18"
+          },
+          "exposition": "internet",
+          "criticite": "haute",
+          "hote_inventorie": true,
+          "priorite": "P3",
+          "raisons": [
+            "EPSS faible (8.1%), aucun signal d'exploitation",
+            "CVSS haut (8.2)",
+            "qualité de détection de 30 %, sous le seuil de 70 % : à confirmer avant correction"
+          ],
+          "a_confirmer": true
+        }
+      ]
+    },
+    {
+      "id": "A10",
+      "priorite": "P3",
+      "echeance": "2027-03-18",
+      "titre": "SSL/TLS: Report Vulnerable Cipher Suites for HTTPS",
+      "type_correctif": "Mitigation",
+      "correctif": "Disable the 64-bit block ciphers (3DES) in the TLS configuration of the web server.",
+      "hotes": [
+        "192.168.56.10"
+      ],
+      "cve": [
+        "CVE-2016-2183"
+      ],
+      "responsables": [
+        "Équipe web"
+      ],
+      "resultats": [
+        {
+          "hote": "192.168.56.10",
+          "nom_hote": "web-vitrine",
+          "port": "443/tcp",
+          "oid": "1.3.6.1.4.1.25623.1.0.900103",
+          "vulnerabilite": "SSL/TLS: Report Vulnerable Cipher Suites for HTTPS",
+          "famille": "SSL and TLS",
+          "cve": [
+            "CVE-2016-2183"
+          ],
+          "cvss": 7.5,
+          "vecteur_cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "qod": 98,
+          "kev": [],
+          "epss": {
+            "cve": "CVE-2016-2183",
+            "score": 0.042,
+            "centile": 0.885,
+            "date": "2026-12-18"
+          },
+          "exposition": "internet",
+          "criticite": "haute",
+          "hote_inventorie": true,
+          "priorite": "P3",
+          "raisons": [
+            "EPSS faible (4.2%), aucun signal d'exploitation",
+            "CVSS haut (7.5)"
+          ],
+          "a_confirmer": false
+        }
+      ]
+    },
+    {
+      "id": "A11",
+      "priorite": "P3",
+      "echeance": "2027-03-18",
+      "titre": "SNMP Agent Default Community Name (public)",
+      "type_correctif": "Workaround",
+      "correctif": "Disable the SNMP service if it is not used, or replace the default community string with a strong value.",
+      "hotes": [
+        "192.168.56.30"
+      ],
+      "cve": [
+        "CVE-1999-0517"
+      ],
+      "responsables": [],
+      "resultats": [
+        {
+          "hote": "192.168.56.30",
+          "nom_hote": "",
+          "port": "161/udp",
+          "oid": "1.3.6.1.4.1.25623.1.0.900115",
+          "vulnerabilite": "SNMP Agent Default Community Name (public)",
+          "famille": "SNMP",
+          "cve": [
+            "CVE-1999-0517"
+          ],
+          "cvss": 7.5,
+          "vecteur_cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "qod": 80,
+          "kev": [],
+          "epss": {
+            "cve": "CVE-1999-0517",
+            "score": 0.031,
+            "centile": 0.869,
+            "date": "2026-12-18"
+          },
+          "exposition": "interne",
+          "criticite": "moyenne",
+          "hote_inventorie": false,
+          "priorite": "P3",
+          "raisons": [
+            "EPSS faible (3.1%), aucun signal d'exploitation",
+            "CVSS haut (7.5)",
+            "hôte absent de l'inventaire, exposition et criticité supposées par défaut"
+          ],
+          "a_confirmer": false
+        }
+      ]
+    },
+    {
+      "id": "A12",
+      "priorite": "P4",
+      "echeance": "2027-06-16",
+      "titre": "SSL/TLS: Deprecated TLSv1.0 and TLSv1.1 Protocol Detection",
+      "type_correctif": "Mitigation",
+      "correctif": "Disable TLSv1.0 and TLSv1.1 and enable TLSv1.2 or later.",
+      "hotes": [
+        "192.168.56.20"
+      ],
+      "cve": [],
+      "responsables": [
+        "Équipe infrastructure"
+      ],
+      "resultats": [
+        {
+          "hote": "192.168.56.20",
+          "nom_hote": "poste-admin",
+          "port": "8443/tcp",
+          "oid": "1.3.6.1.4.1.25623.1.0.900111",
+          "vulnerabilite": "SSL/TLS: Deprecated TLSv1.0 and TLSv1.1 Protocol Detection",
+          "famille": "SSL and TLS",
+          "cve": [],
+          "cvss": 4.3,
+          "vecteur_cvss": "AV:N/AC:M/Au:N/C:P/I:N/A:N",
+          "qod": 98,
+          "kev": [],
+          "epss": null,
+          "exposition": "interne",
+          "criticite": "haute",
+          "hote_inventorie": true,
+          "priorite": "P4",
+          "raisons": [
+            "aucun signal d'exploitation disponible (pas de CVE ou pas de score EPSS)",
+            "CVSS moyen (4.3)"
+          ],
+          "a_confirmer": false
+        }
+      ]
+    }
+  ]
+}
