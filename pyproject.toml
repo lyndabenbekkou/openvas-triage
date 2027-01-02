@@ -1,6 +1,6 @@
 [build-system]
-requires = ["setuptools>=68"]
-build-backend = "setuptools.build_meta"
+requires = ["setuptools>=77"]
+build-backend = "setuptools>=77"
 
 [project]
 name = "ovtriage"
@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Priorisation des résultats OpenVAS avec le catalogue KEV de la CISA, EPSS et CVSS"
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = "MIT"
 dependencies = ["defusedxml>=0.7"]
 keywords = ["openvas", "greenbone", "vulnerability-management", "epss", "kev", "cvss"]
 classifiers = [
